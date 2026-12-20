@@ -1,0 +1,4 @@
+# Dependencias del pipeline LUB 26/27 (Python 3.11+)
+pandas>=2.1.0
+numpy>=1.26.0
+openpyxl>=3.1.0

@@ -1,0 +1,26 @@
+# Python / entornos virtuales / caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Caché pesada de JSON crudos (~57 MB) y Excel consolidado regenerable
+# (Los CSV procesados en salida_fubb/*.csv y reportes HTML en reportes_scouting/ SÍ se versionan)
+salida_fubb/raw_json/
+*.xlsx
+*.xls
+
+# Archivos locales de entorno, editores y sistema operativo
+.env
+.env.local
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
